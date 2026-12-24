@@ -29,6 +29,9 @@
 [submodule "Rpoppler"]
 	path = Rpoppler
 	url = https://github.com/cran/Rpoppler
+[submodule "Rsymphony"]
+	path = Rsymphony
+	url = https://github.com/cran/Rsymphony
 [submodule "Unicode"]
 	path = Unicode
 	url = https://github.com/cran/Unicode
